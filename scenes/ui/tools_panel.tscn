@@ -53,6 +53,7 @@ layout_mode = 2
 [node name="ToolAxe" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(26, 26)
 layout_mode = 2
+focus_mode = 1
 theme_type_variation = &"ToolButten"
 icon = SubResource("AtlasTexture_0jxvs")
 icon_alignment = 1
@@ -60,6 +61,7 @@ icon_alignment = 1
 [node name="ToolTilling" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(26, 26)
 layout_mode = 2
+focus_mode = 1
 theme_type_variation = &"ToolButten"
 icon = SubResource("AtlasTexture_a6726")
 icon_alignment = 1
@@ -67,6 +69,7 @@ icon_alignment = 1
 [node name="ToolWatering" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(26, 26)
 layout_mode = 2
+focus_mode = 1
 theme_type_variation = &"ToolButten"
 icon = SubResource("AtlasTexture_ur6ba")
 icon_alignment = 1
@@ -74,6 +77,7 @@ icon_alignment = 1
 [node name="ToolCorn" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(26, 26)
 layout_mode = 2
+focus_mode = 1
 theme_type_variation = &"ToolButten"
 icon = SubResource("AtlasTexture_bdu3n")
 icon_alignment = 1
@@ -81,6 +85,7 @@ icon_alignment = 1
 [node name="ToolTomato" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(26, 26)
 layout_mode = 2
+focus_mode = 1
 theme_type_variation = &"ToolButten"
 icon = SubResource("AtlasTexture_62b2c")
 icon_alignment = 1

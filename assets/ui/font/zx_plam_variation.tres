@@ -1,0 +1,10 @@
+[gd_resource type="FontVariation" load_steps=2 format=3 uid="uid://b40pt1mecbhwq"]
+
+[ext_resource type="FontFile" uid="uid://bhfhmi51oumip" path="res://assets/ui/font/zx_plam.ttf" id="1_i6kgk"]
+
+[resource]
+base_font = ExtResource("1_i6kgk")
+spacing_glyph = -3
+spacing_space = -6
+spacing_top = 1
+spacing_bottom = 3

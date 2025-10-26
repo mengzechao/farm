@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://dp1u2a06oxi7n"]
+
+[ext_resource type="Texture2D" uid="uid://cckg8ufnohyk1" path="res://assets/game/objects/basic_plants.png" id="1_gmdwi"]
+[ext_resource type="PackedScene" uid="uid://bdgejmjhebbwa" path="res://scenes/components/collectable_component.tscn" id="2_dqpvx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5ige2"]
+radius = 6.0
+
+[node name="CornHarvest" type="Sprite2D"]
+texture = ExtResource("1_gmdwi")
+hframes = 6
+vframes = 2
+frame = 5
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_dqpvx")]
+collectable_name = "corn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+shape = SubResource("CircleShape2D_5ige2")

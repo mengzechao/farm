@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://2opbsp6giw15"]
+[gd_scene load_steps=4 format=3 uid="uid://2opbsp6giw15"]
 
 [ext_resource type="Theme" uid="uid://csb217juh20wo" path="res://scenes/ui/game_ui_theme.tres" id="1_e2vrk"]
 [ext_resource type="PackedScene" uid="uid://2kq5ub8dbhrt" path="res://scenes/ui/tools_panel.tscn" id="2_gusqm"]
+[ext_resource type="PackedScene" uid="uid://dr0skp42dkg0y" path="res://scenes/ui/inventory_panel.tscn" id="3_gusqm"]
 
 [node name="GameScreen" type="CanvasLayer"]
 
@@ -20,3 +21,8 @@ size_flags_vertical = 8
 
 [node name="ToolsPanel" parent="MarginContainer/CenterContainer" instance=ExtResource("2_gusqm")]
 layout_mode = 2
+
+[node name="InventoryPanel" parent="MarginContainer" instance=ExtResource("3_gusqm")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4

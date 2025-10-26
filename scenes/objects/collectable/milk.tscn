@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bilav3fy44sai"]
+
+[ext_resource type="Texture2D" uid="uid://bc05lnejrlptj" path="res://assets/game/objects/simple_milk_and_grass_item.png" id="1_hyuol"]
+[ext_resource type="PackedScene" uid="uid://bdgejmjhebbwa" path="res://scenes/components/collectable_component.tscn" id="2_jkpx0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1rcub"]
+radius = 7.071068
+
+[node name="Milk" type="Sprite2D"]
+texture = ExtResource("1_hyuol")
+hframes = 4
+frame = 2
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_jkpx0")]
+collectable_name = "milk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+shape = SubResource("CircleShape2D_1rcub")
