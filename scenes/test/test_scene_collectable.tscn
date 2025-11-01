@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://djwy53qdsstrw" path="res://scenes/objects/rocks/stone.tscn" id="4_ma31v"]
 [ext_resource type="PackedScene" uid="uid://cpcgb5yqkluko" path="res://scenes/objects/trees/log.tscn" id="5_w0yft"]
 [ext_resource type="PackedScene" uid="uid://bilav3fy44sai" path="res://scenes/objects/collectable/milk.tscn" id="6_fwq2c"]
-[ext_resource type="PackedScene" uid="uid://dp1u2a06oxi7n" path="res://scenes/objects/collectable/corn_harvest.tscn" id="7_wxa84"]
-[ext_resource type="PackedScene" uid="uid://d4e7rt7ap4by0" path="res://scenes/objects/collectable/tomato_harvest.tscn" id="8_gx0in"]
+[ext_resource type="PackedScene" uid="uid://dp1u2a06oxi7n" path="res://scenes/objects/plants/corn_harvest.tscn" id="7_wxa84"]
+[ext_resource type="PackedScene" uid="uid://d4e7rt7ap4by0" path="res://scenes/objects/plants/tomato_harvest.tscn" id="8_gx0in"]
 
 [node name="TestSceneTilemap" type="Node2D"]
 y_sort_enabled = true

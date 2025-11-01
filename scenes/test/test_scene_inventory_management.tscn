@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://djwy53qdsstrw" path="res://scenes/objects/rocks/stone.tscn" id="4_7fi45"]
 [ext_resource type="PackedScene" uid="uid://cpcgb5yqkluko" path="res://scenes/objects/trees/log.tscn" id="5_5f7m3"]
 [ext_resource type="PackedScene" uid="uid://bilav3fy44sai" path="res://scenes/objects/collectable/milk.tscn" id="6_jioxk"]
-[ext_resource type="PackedScene" uid="uid://dp1u2a06oxi7n" path="res://scenes/objects/collectable/corn_harvest.tscn" id="7_7l6js"]
-[ext_resource type="PackedScene" uid="uid://d4e7rt7ap4by0" path="res://scenes/objects/collectable/tomato_harvest.tscn" id="8_afob1"]
+[ext_resource type="PackedScene" uid="uid://dp1u2a06oxi7n" path="res://scenes/objects/plants/corn_harvest.tscn" id="7_7l6js"]
+[ext_resource type="PackedScene" uid="uid://d4e7rt7ap4by0" path="res://scenes/objects/plants/tomato_harvest.tscn" id="8_afob1"]
 [ext_resource type="PackedScene" uid="uid://2opbsp6giw15" path="res://scenes/ui/game_screen.tscn" id="9_gttdp"]
 
 [node name="TestSceneInventoryPanel" type="Node2D"]
