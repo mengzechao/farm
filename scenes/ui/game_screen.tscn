@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://2opbsp6giw15"]
+[gd_scene load_steps=5 format=3 uid="uid://2opbsp6giw15"]
 
 [ext_resource type="Theme" uid="uid://csb217juh20wo" path="res://scenes/ui/game_ui_theme.tres" id="1_e2vrk"]
 [ext_resource type="PackedScene" uid="uid://2kq5ub8dbhrt" path="res://scenes/ui/tools_panel.tscn" id="2_gusqm"]
 [ext_resource type="PackedScene" uid="uid://dr0skp42dkg0y" path="res://scenes/ui/inventory_panel.tscn" id="3_gusqm"]
+[ext_resource type="PackedScene" uid="uid://bocara0af5hwj" path="res://scenes/ui/day_and_night_panel.tscn" id="4_gkbp4"]
 
 [node name="GameScreen" type="CanvasLayer"]
 
@@ -26,3 +27,7 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+
+[node name="DayAndNightPanel" parent="MarginContainer" instance=ExtResource("4_gkbp4")]
+layout_mode = 2
+size_flags_horizontal = 8
